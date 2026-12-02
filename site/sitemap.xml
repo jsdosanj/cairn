@@ -13,12 +13,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://cairn.dosanjhlabs.com/pricing.html</loc>
-    <lastmod>2026-07-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://cairn.dosanjhlabs.com/ai-policy.html</loc>
     <lastmod>2026-07-07</lastmod>
     <changefreq>yearly</changefreq>
