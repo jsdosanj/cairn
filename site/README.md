@@ -13,7 +13,7 @@ itself is free and open source (AGPL-3.0) and lives at
 ## Pages
 
 - `index.html` — landing page
-- `pricing.html` — free and open source (AGPL-3.0), no paid plans
+- `_redirects` — retires the old pricing page (301 to home)
 - `docs.html` — setup guide, FAQ, and support
 
 ## What's here

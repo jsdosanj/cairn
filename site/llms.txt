@@ -30,8 +30,6 @@ limits, and no license keys. It's also installable from PyPI as `cairn-sync`.
   features, integrations, and install instructions.
 - [Docs](https://cairn.dosanjhlabs.com/docs.html): setup guide (install,
   connect sources, point at Snipe-IT, dry-run then sync) and FAQ.
-- [Pricing](https://cairn.dosanjhlabs.com/pricing.html): free and open
-  source, forever — no paid plans, seat limits, or license keys.
 - [AI & content-usage policy](https://cairn.dosanjhlabs.com/ai-policy.html):
   how AI/answer crawlers may use this site's content.
 
